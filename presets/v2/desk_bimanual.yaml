@@ -199,6 +199,11 @@ body_camera:
 
 systems:
   openarm_cell_hardware_interface:
+    # Used with use_fake_hardware:=false. The lifter has its own CAN bus.
+    plugin: openarm_lifter_hardware/OpenArmLifterHW
+    params:
+      can_interface: canlift
+    command_interfaces: [position]
     components:
       body:
         joints: [joint1]
