@@ -24,6 +24,7 @@ A preset is a YAML file under `presets/` that lists the components of a robot an
 | --- | --- |
 | [`v2/default_bimanual`](presets/v2/default_bimanual.yaml) | OpenArm 2.0 body, both arms with pinch grippers and the body camera (default) |
 | [`v2/cell_bimanual`](presets/v2/cell_bimanual.yaml) | OpenArm Cell with its lifter, both arms with pinch grippers and the body camera |
+| [`v2/desk_bimanual`](presets/v2/desk_bimanual.yaml) | Open-frame desk station with a 380 mm lifter, both arms with pinch grippers and the body camera |
 | [`v2/left_arm_with_pinch_gripper`](presets/v2/left_arm_with_pinch_gripper.yaml), [`v2/right_arm_with_pinch_gripper`](presets/v2/right_arm_with_pinch_gripper.yaml) | One OpenArm 2.0 arm with a pinch gripper |
 | [`v1/default_bimanual`](presets/v1/default_bimanual.yaml) | OpenArm 1.0 body and both arms with parallel-link grippers |
 | [`v1/default_single`](presets/v1/default_single.yaml) | One OpenArm 1.0 arm with a parallel-link gripper |

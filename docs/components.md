@@ -27,6 +27,7 @@ The type also changes one default: an instance attached to a `body` without a re
 | `arm/openarm_v1.0` | 8 | 7 | `ee_mount_point` |
 | `arm/openarm_v2.0` | 8 | 7 | `ee_mount_point` |
 | `body/cell` | 2 | 1 | `left_arm_mount_point`, `right_arm_mount_point`, `lifter_camera_mount_point`, `arm_origin`, `ceiling_camera_mount_point` |
+| `body/desk` | 2 | 1 | `left_arm_mount_point`, `right_arm_mount_point`, `lifter_camera_mount_point`, `arm_origin` |
 | `body/example_mobile_platform` | 10 | 9 | `arm_origin`, `left_arm_mount_point`, `right_arm_mount_point`, `column_top_mount_point` |
 | `body/v1.0` | 1 | 0 | `left_arm_mount_point`, `right_arm_mount_point` |
 | `body/v2.0` | 1 | 0 | `left_arm_mount_point`, `right_arm_mount_point`, `arm_origin`, `camera_mount_point` |
